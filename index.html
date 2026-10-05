@@ -437,7 +437,7 @@
   @keyframes pulse{ 0%{ box-shadow:0 0 0 0 rgba(245,165,36,.55);} 100%{ box-shadow:0 0 0 10px rgba(245,165,36,0);} }
   .partner-logos{
     display:grid;
-    grid-template-columns:repeat(5, minmax(0,1fr));
+    grid-template-columns:repeat(6, minmax(0,1fr));
     gap:16px;
     margin-top:28px;
   }
@@ -458,6 +458,11 @@
      so it fills the tile height instead of matching their 52px mark height. */
   .partner-tile.badge{ padding:14px; }
   .partner-tile img.cisco{ height:100%; width:100%; max-height:122px; }
+  /* HPE's badge is also a self-contained shield with its own outline. */
+  .partner-tile img.hpe{ height:122px; width:auto; }
+  @media (max-width: 1180px){
+    .partner-logos{ grid-template-columns:repeat(3, minmax(0,1fr)); }
+  }
 
   /* ================= contact ================= */
   .contact-grid{
@@ -737,6 +742,7 @@
           <div class="partner-tile"><img src="partner-veeam.png" alt="Veeam Cloud &amp; Service Provider — Registered" class="veeam"></div>
           <div class="partner-tile"><img src="partner-fortinet.png" alt="Fortinet Engage Partner Program — Advocate Partner, Integrator" class="veeam"></div>
           <div class="partner-tile badge"><img src="partner-cisco.svg" alt="Cisco Partner" class="cisco"></div>
+          <div class="partner-tile badge"><img src="partner-hpe.png" alt="Hewlett Packard Enterprise Solution Provider — Business Partner" class="hpe" width="575" height="600"></div>
         </div>
       </div>
     </section>
