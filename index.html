@@ -437,7 +437,7 @@
   @keyframes pulse{ 0%{ box-shadow:0 0 0 0 rgba(245,165,36,.55);} 100%{ box-shadow:0 0 0 10px rgba(245,165,36,0);} }
   .partner-logos{
     display:grid;
-    grid-template-columns:repeat(8, minmax(0,1fr));
+    grid-template-columns:repeat(9, minmax(0,1fr));
     gap:16px;
     margin-top:28px;
   }
@@ -464,6 +464,8 @@
   .partner-tile img.lenovo{ height:100%; width:100%; max-height:122px; }
   /* Adobe's badge is also a self-contained card with its own shadow. */
   .partner-tile img.adobe{ height:100%; width:100%; max-height:122px; }
+  /* GitLab's badge is also a self-contained card with its own icon tile. */
+  .partner-tile img.gitlab{ height:100%; width:100%; max-height:122px; }
   @media (max-width: 1180px){
     .partner-logos{ grid-template-columns:repeat(3, minmax(0,1fr)); }
   }
@@ -749,6 +751,7 @@
           <div class="partner-tile badge"><img src="partner-hpe.png" alt="Hewlett Packard Enterprise Solution Provider — Business Partner" class="hpe" width="575" height="600"></div>
           <div class="partner-tile badge"><img src="partner-lenovo.png" alt="Lenovo 360 Authorized Partner 2026" class="lenovo" width="2387" height="1751"></div>
           <div class="partner-tile badge"><img src="partner-adobe.png" alt="Adobe Registered Reseller" class="adobe" width="2011" height="789"></div>
+          <div class="partner-tile badge"><img src="partner-gitlab.png" alt="GitLab Channel Partner" class="gitlab" width="1084" height="400"></div>
         </div>
       </div>
     </section>
